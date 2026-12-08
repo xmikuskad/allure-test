@@ -16,7 +16,7 @@ Vyžaduje JDK 21, Maven a Node.js 24.
 
 ```sh
 mvn clean verify
-npx --yes allure@3.33.0 generate target/allure-results -o allure-report --single-file
+npx --yes allure@3.33.0 generate target/allure-results -c allurerc.mjs -o allure-report
 find allure-report -name index.html
 ```
 
